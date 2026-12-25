@@ -6,7 +6,7 @@ module github.com/buildpacks/github-actions
 go 1.27.0
 
 require (
-	github.com/buildpacks/libcnb v1.30.4
+	github.com/buildpacks/libcnb/v2 v2.1.0
 	github.com/google/go-containerregistry v0.22.1
 	github.com/google/go-github/v89 v89.0.0
 	github.com/onsi/gomega v1.45.0
@@ -18,7 +18,7 @@ require (
 
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
-	github.com/Masterminds/semver/v3 v3.5.0 // indirect
+	github.com/Masterminds/semver v1.5.0 // indirect
 	github.com/docker/cli v29.10.2+incompatible // indirect
 	github.com/docker/docker-credential-helpers v0.9.14 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
